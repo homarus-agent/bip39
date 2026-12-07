@@ -1,0 +1,9 @@
+allowBuilds:
+  electron: true
+  electron-winstaller: false
+
+ignoredBuiltDependencies:
+  - electron-winstaller
+
+onlyBuiltDependencies:
+  - electron
